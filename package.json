@@ -1,0 +1,51 @@
+{
+  "name": "aniren",
+  "version": "0.0.1",
+  "description": "A CLI tool to render static or animated HTML/SVG/CSS/JS/SMIL content to static or animated WEBP/GIF/PNG",
+  "author": {
+    "name": "Tomas Ravinskas",
+    "email": "tomas@tomasrav.me",
+    "url": "https://tomasrav.me/"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OzymandiasTheGreat/aniren",
+  "repository": "https://github.com/OzymandiasTheGreat/aniren",
+  "bugs": "https://github.com/OzymandiasTheGreat/aniren/issues",
+  "type": "module",
+  "bin": {
+    "aniren": "./bin/aniren.js"
+  },
+  "exports": {
+    "./package": "./package.json"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/OzymandiasTheGreat"
+    }
+  ],
+  "keywords": [
+    "html",
+    "svg",
+    "webp",
+    "gif",
+    "apng",
+    "animated",
+    "render",
+    "convert"
+  ],
+  "files": [
+    "bin",
+    "NOTICE"
+  ],
+  "dependencies": {
+    "@pdf-lib/upng": "^1.0.1",
+    "get-mime-type": "^2.0.2",
+    "paparam": "^1.10.1",
+    "playwright": "^1.60.0",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
