@@ -1,6 +1,6 @@
 {
   "name": "aniren",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "A CLI tool to render static or animated HTML/SVG/CSS/JS/SMIL content to static or animated WEBP/GIF/PNG",
   "author": {
     "name": "Tomas Ravinskas",
