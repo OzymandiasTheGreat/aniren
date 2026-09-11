@@ -196,17 +196,18 @@ async function runner({ args, flags }) {
 }
 
 function parseViewport(viewport) {
-  const dimensions = viewport.split("x")
-
-  if (dimensions.length > 2 || dimensions.find((dim) => !INTEGER_REGEX.test(dim))) {
-    throw new Error(
-      `Viewport dimensions must be in the form "INTEGERxINTEGER" or "INTEGER". Got "${viewport}" instead.`,
-    )
+  if (!isNaN(viewport)) {
+    const val = Number(viewport);
+    return { width: val, height: val };
   }
-
-  const [width, height = width] = dimensions.map(parseInt)
-
-  return { width, height }
+  const dimensions = String(viewport).toLowerCase().split("x");
+  if (dimensions.length === 1) {
+    const val = parseInt(dimensions[0], 10);
+    return { width: val, height: val };
+  }
+  const width = parseInt(dimensions[0], 10);
+  const height = parseInt(dimensions[1], 10);
+  return { width, height };
 }
 
 function parseDuration(duration) {
